@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="My First Workspace - Complete HTML Practice Project">
+    <meta name="keywords" content="HTML, Practice, Forms, Tables, Multimedia, Resume">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Workspace</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+<header>
+    <h1>Hello World</h1>
+    <nav>
+        <ul>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#survey">Survey</a></li>
+            <li><a href="#article">Article</a></li>
+            <li><a href="#contact" title="Go to contact section">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- Headings -->
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+<h3>Heading 3</h3>
+<h4>Heading 4</h4>
+<h5>Heading 5</h5>
+<h6>Heading 6</h6>
+
+<!-- Paragraph & Formatting -->
+<p>My favorite hobby is reading because it expands <b>imagination</b> and builds <i>creativity</i>.</p>
+<p>It is <strong>important</strong> to grow and <em>stay curious</em>.</p>
+<p>This is line one.<br>This is line two.</p>
+
+<hr>
+
+<p>Practice is the <mark>key</mark> to success.</p>
+<p>Water: H<sub>2</sub>O and math: x<sup>2</sup></p>
+<p>I <del>hate</del> <ins>love</ins> coding.</p>
+
+<blockquote>
+    "The best way to predict the future is to create it."
+    <cite>– Peter Drucker</cite>
+</blockquote>
+
+<!-- Lists -->
+<h2>Favorite Foods</h2>
+<ul>
+    <li>Pizza</li>
+    <li>Sushi</li>
+    <li>Pasta</li>
+</ul>
+
+<h2>Morning Routine</h2>
+<ol>
+    <li>Wake up</li>
+    <li>Brush teeth</li>
+    <li>Exercise
+        <ul>
+            <li>Pushups</li>
+            <li>Stretching</li>
+        </ul>
+    </li>
+</ol>
+
+<ol type="I" start="10">
+    <li>Task One</li>
+    <li>Task Two</li>
+</ol>
+
+<dl>
+    <dt>HTML</dt>
+    <dd>Markup language for web pages</dd>
+    <dt>CSS</dt>
+    <dd>Styles web pages</dd>
+    <dt>JavaScript</dt>
+    <dd>Adds interactivity</dd>
+</dl>
+
+<!-- Links -->
+<p><a href="https://google.com" target="_blank">Visit Google</a></p>
+<p><a href="#bottom">Jump to Bottom</a></p>
+<p><a href="mailto:test@example.com">Send Email</a></p>
+<p><a href="tel:+1234567890">Call Us</a></p>
+<p><a href="sample.pdf" download>Download PDF</a></p>
+
+<!-- Image as link -->
+<a href="https://google.com">
+    <img src="https://via.placeholder.com/150" alt="Sample Image" width="150" height="150">
+</a>
+
+<!-- Table -->
+<h2>Sample Table</h2>
+<table border="1">
+    <caption>Basic Table</caption>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th colspan="2">Details</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td rowspan="2">John</td>
+            <td>Age</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>City</td>
+            <td>NY</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3">End of Table</td>
+        </tr>
+    </tfoot>
+</table>
+
+<!-- Weekly Schedule -->
+<h2>Weekly Schedule</h2>
+<table border="1">
+<tr>
+<th>Day</th><th>Activity</th>
+</tr>
+<tr><td>Monday</td><td>Study</td></tr>
+<tr><td>Tuesday</td><td>Workout</td></tr>
+<tr><td>Wednesday</td><td>Project Work</td></tr>
+</table>
+
+<!-- Multimedia -->
+<h2>Video</h2>
+<iframe width="300" height="200"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen></iframe>
+
+<h2>Google Map</h2>
+<iframe width="300" height="200"
+src="https://maps.google.com/maps?q=New%20York&output=embed">
+</iframe>
+
+<audio controls>
+    <source src="audio.mp3" type="audio/mpeg">
+</audio>
+
+<video width="320" height="240" controls poster="https://via.placeholder.com/320x240">
+    <source src="video.mp4" type="video/mp4">
+</video>
+
+<figure>
+    <img src="https://via.placeholder.com/200" alt="Nature">
+    <figcaption>Beautiful Nature</figcaption>
+</figure>
+
+<!-- SVG -->
+<svg width="100" height="100">
+    <circle cx="50" cy="50" r="40" stroke="black" stroke-width="2" fill="blue" />
+</svg>
+
+<!-- FORM -->
+<section id="survey">
+<h2>Survey Form</h2>
+<form>
+<fieldset>
+<legend>Personal Info</legend>
+
+<label for="fname">First Name:</label>
+<input type="text" id="fname" name="fname" placeholder="Enter name" required><br>
+
+<label for="email">Email:</label>
+<input type="email" id="email" required><br>
+
+<label>Password:</label>
+<input type="password"><br>
+
+<label>Number (1-10):</label>
+<input type="number" min="1" max="10"><br>
+
+<label>Range:</label>
+<input type="range" min="0" max="100"><br>
+
+<label>Date:</label>
+<input type="date"><br>
+
+<label>Color:</label>
+<input type="color"><br>
+
+<label>Upload File:</label>
+<input type="file"><br>
+
+<label>Search:</label>
+<input type="search"><br>
+
+<input type="hidden" value="hiddenData">
+
+</fieldset>
+
+<label>Gender:</label>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+
+<br>
+
+<label>Skills:</label>
+<input type="checkbox"> HTML
+<input type="checkbox"> CSS
+<input type="checkbox"> JS
+
+<br>
+
+<label>Country:</label>
+<select>
+<option>USA</option>
+<option>UK</option>
+<option>Canada</option>
+</select>
+
+<br>
+
+<label>Comments:</label>
+<textarea rows="4" cols="30"></textarea>
+
+<br>
+
+<button type="submit">Submit</button>
+<button type="reset">Reset</button>
+
+</form>
+</section>
+
+<!-- Article -->
+<section id="article">
+<article>
+<h2>News Article</h2>
+<time datetime="2026-02-18">Feb 18, 2026</time>
+<p>This is a structured article section.</p>
+</article>
+</section>
+
+</main>
+
+<aside>
+    <h3>Sidebar</h3>
+    <p>Extra links or info here.</p>
+</aside>
+
+<footer id="contact">
+    <address>
+        Contact us at test@example.com
+    </address>
+    <p>&copy; 2026 My First Workspace</p>
+</footer>
+
+<p id="bottom">You reached the bottom!</p>
+
+</body>
+</html>
